@@ -1,4 +1,4 @@
-<!-- README presentation inspired by wOLFSMITh's GitHub Profile Guide. Typing animation: Readme Typing SVG. Topic badges link to individual sections in this repository. -->
+<!-- README presentation inspired by wOLFSMITh's GitHub Profile Guide. Typing animation: Readme Typing SVG. Technology badges link to the corresponding notes. -->
 <h1 align="center">开发笔记</h1>
 
 <p align="center">
@@ -9,17 +9,20 @@
 </p>
 
 <p align="center">
-  <a href="./jvm.md#3%E7%B1%BB%E5%8A%A0%E8%BD%BD%E4%B8%8E%E5%AD%97%E8%8A%82%E7%A0%81%E6%8A%80%E6%9C%AF"><img src="./assets/readme-topic-bytecode.svg" alt="JVM 字节码 笔记" width="98" height="26"></a>
-  <a href="./jvm.md#47-g1%E5%9B%9E%E6%94%B6%E5%99%A8"><img src="./assets/readme-topic-g1-gc.svg" alt="G1 垃圾回收 笔记" width="52" height="26"></a>
-  <a href="./%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B.md#aqs"><img src="./assets/readme-topic-aqs.svg" alt="AQS 同步器 笔记" width="42" height="26"></a>
-  <a href="./Netty.md#22-nioeventloop"><img src="./assets/readme-topic-nio.svg" alt="Netty NIO 事件循环 笔记" width="40" height="26"></a>
-  <a href="./Spring.md"><img src="./assets/readme-topic-spring.svg" alt="Spring 笔记" width="55" height="26"></a>
+  <a href="./%E7%BB%BC%E5%90%88/java%26%E9%9B%86%E5%90%88.md"><img src="./assets/readme-java.svg" alt="Java 笔记" width="72" height="26"></a>
+  <a href="./jvm.md"><img src="./assets/readme-jvm.svg" alt="JVM 笔记" width="65" height="26"></a>
+  <a href="./Go.md"><img src="./assets/readme-go.svg" alt="Go 笔记" width="58" height="26"></a>
+  <a href="./Netty.md"><img src="./assets/readme-netty.svg" alt="Netty 笔记" width="80" height="26"></a>
+  <a href="./Dubbo.md"><img src="./assets/readme-dubbo.svg" alt="Dubbo 笔记" width="84" height="26"></a>
+  <a href="./%E9%9D%A2%E8%AF%95/Linux%E9%9D%A2%E8%AF%95%E9%A2%98.md"><img src="./assets/readme-linux.svg" alt="Linux 笔记" width="80" height="26"></a>
+  <a href="./Spring.md"><img src="./assets/readme-spring.svg" alt="Spring 笔记" width="89" height="26"></a>
   <br>
-  <a href="./MySQL%E9%AB%98%E7%BA%A7%E5%AE%8B%E7%BA%A2%E5%BA%B7.md#3mvcc%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86"><img src="./assets/readme-topic-mvcc.svg" alt="MySQL MVCC 笔记" width="51" height="26"></a>
-  <a href="./%E8%B0%B7%E7%B2%92%E5%95%86%E5%9F%8E.md#%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1"><img src="./assets/readme-topic-distributed-tx.svg" alt="分布式事务 笔记" width="77" height="26"></a>
-  <a href="./%E8%B0%B7%E7%B2%92%E5%95%86%E5%9F%8E.md#%E7%BC%93%E5%AD%98%E4%B8%80%E8%87%B4%E6%80%A7%E9%97%AE%E9%A2%98"><img src="./assets/readme-topic-cache-consistency.svg" alt="缓存一致性 笔记" width="77" height="26"></a>
-  <a href="./hello-agent%E9%9A%8F%E8%AE%B0.md#rag%E7%9A%84%E6%A3%80%E7%B4%A2"><img src="./assets/readme-topic-rag.svg" alt="RAG 检索 笔记" width="42" height="26"></a>
-  <a href="./hello-agent%E9%9A%8F%E8%AE%B0.md#contextbuilder"><img src="./assets/readme-topic-agent.svg" alt="Agent ContextBuilder 笔记" width="52" height="26"></a>
+  <a href="./MySQL%E9%AB%98%E7%BA%A7%E5%AE%8B%E7%BA%A2%E5%BA%B7.md"><img src="./assets/readme-mysql.svg" alt="MySQL 笔记" width="82" height="26"></a>
+  <a href="./%E7%BB%BC%E5%90%88/redis.md"><img src="./assets/readme-redis.svg" alt="Redis 笔记" width="79" height="26"></a>
+  <a href="./Kafka.md"><img src="./assets/readme-kafka.svg" alt="Kafka 笔记" width="81" height="26"></a>
+  <a href="./RabbitMQ.md"><img src="./assets/readme-rabbitmq.svg" alt="RabbitMQ 笔记" width="107" height="26"></a>
+  <a href="./Elasticsearch.md"><img src="./assets/readme-elasticsearch.svg" alt="Elasticsearch 笔记" width="143" height="26"></a>
+  <a href="./hello-agent%E9%9A%8F%E8%AE%B0.md"><img src="./assets/readme-agent.svg" alt="Agent 笔记" width="81" height="26"></a>
 </p>
 
 <p align="center">
