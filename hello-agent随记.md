@@ -1,3 +1,5 @@
+[文件索引](./%E6%96%87%E4%BB%B6%E7%B4%A2%E5%BC%95.md) · [本篇 PDF](./%E5%AF%BC%E5%87%BA/hello-agent%E9%9A%8F%E8%AE%B0.pdf)
+
 hello-agent随记
 
 # 记忆

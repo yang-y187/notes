@@ -1,3 +1,5 @@
+[文件索引](./%E6%96%87%E4%BB%B6%E7%B4%A2%E5%BC%95.md) · [本篇 PDF](./%E5%AF%BC%E5%87%BA/zookeeper.pdf)
+
 学习文档：https://wxler.github.io/2021/03/01/175946/#7-zookeeper%E7%9B%91%E5%90%AC%E9%80%9A%E7%9F%A5%E6%9C%BA%E5%88%B6
 
 # 前言 ZNode
